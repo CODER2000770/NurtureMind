@@ -1,3 +1,4 @@
+
 'use server';
 /**
  * @fileOverview A Genkit flow for generating personalized, encouraging messages from the user's NurtureMind pet.
@@ -64,11 +65,19 @@ const petEncouragementFlow = ai.defineFlow(
     outputSchema: PetEncouragementOutputSchema
   },
   async (input) => {
-    const { output } = await petEncouragementPrompt(input);
-    if (!output) {
-      throw new Error('Failed to generate encouragement message.');
+    try {
+      const { output } = await petEncouragementPrompt(input);
+      if (!output) {
+        throw new Error('No output from prompt');
+      }
+      return output;
+    } catch (error) {
+      console.error("Genkit Flow Error (Encouragement):", error);
+      // Fallback message if AI key is invalid or service is down
+      return { 
+        message: `Hello! I'm ${input.petName} and I'm so proud of your hard work. Let's keep growing together! ✨` 
+      };
     }
-    return output;
   }
 );
 

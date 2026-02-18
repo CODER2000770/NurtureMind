@@ -1,3 +1,4 @@
+
 'use server';
 /**
  * @fileOverview A Genkit flow for the NurtureMind pet companion to provide context-aware advice and reminders.
@@ -100,7 +101,17 @@ const petTaskGuidanceFlow = ai.defineFlow(
     outputSchema: PetTaskGuidanceOutputSchema,
   },
   async input => {
-    const {output} = await petTaskGuidancePrompt(input);
-    return output!;
+    try {
+      const {output} = await petTaskGuidancePrompt(input);
+      if (!output) throw new Error('No output from prompt');
+      return output;
+    } catch (error) {
+      console.error("Genkit Flow Error (Guidance):", error);
+      return {
+        message: "I'm always here to help you stay on track! Let's tackle these tasks one by one. 🌈",
+        petReaction: "happy_bounce",
+        adviceCategory: "encouragement"
+      };
+    }
   }
 );
