@@ -1,0 +1,53 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "pet-bloomie-egg",
+      "description": "A cute green egg with flower patterns",
+      "imageUrl": "https://picsum.photos/seed/bloomie-egg/400/400",
+      "imageHint": "green egg flower"
+    },
+    {
+      "id": "pet-bloomie-hatchling",
+      "description": "A small sprout-like creature with big eyes",
+      "imageUrl": "https://picsum.photos/seed/bloomie-hatch/400/400",
+      "imageHint": "cute sprout creature"
+    },
+    {
+      "id": "pet-bloomie-juvenile",
+      "description": "A small leafy dinosaur creature",
+      "imageUrl": "https://picsum.photos/seed/bloomie-juv/400/400",
+      "imageHint": "leafy monster"
+    },
+    {
+      "id": "pet-bloomie-adult",
+      "description": "A majestic floral dragon",
+      "imageUrl": "https://picsum.photos/seed/bloomie-adult/400/400",
+      "imageHint": "flower dragon"
+    },
+    {
+      "id": "pet-sparky-egg",
+      "description": "A yellow egg with lightning bolt patterns",
+      "imageUrl": "https://picsum.photos/seed/sparky-egg/400/400",
+      "imageHint": "yellow egg lightning"
+    },
+    {
+      "id": "pet-sparky-adult",
+      "description": "A powerful electric tiger creature",
+      "imageUrl": "https://picsum.photos/seed/sparky-adult/400/400",
+      "imageHint": "electric tiger"
+    },
+    {
+      "id": "pet-misty-egg",
+      "description": "A blue egg with wave patterns",
+      "imageUrl": "https://picsum.photos/seed/misty-egg/400/400",
+      "imageHint": "blue egg wave"
+    },
+    {
+      "id": "pet-misty-adult",
+      "description": "A graceful water serpent",
+      "imageUrl": "https://picsum.photos/seed/misty-adult/400/400",
+      "imageHint": "water serpent"
+    }
+  ]
+}
