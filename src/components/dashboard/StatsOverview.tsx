@@ -3,8 +3,9 @@
 
 import React from 'react';
 import { UserProfile } from '@/lib/types';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { Trophy, Flame, Target, CheckCircle2 } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 interface StatsOverviewProps {
   profile: UserProfile;
