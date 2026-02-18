@@ -8,8 +8,7 @@ import { PetCard } from '@/components/dashboard/PetCard';
 import { TaskItem } from '@/components/dashboard/TaskItem';
 import { AddTaskDialog } from '@/components/dashboard/AddTaskDialog';
 import { StatsOverview } from '@/components/dashboard/StatsOverview';
-import { ScrollArea } from '@/components/ui/scroll-area';
-import { LogOut, Settings, Bell, Target } from 'lucide-react';
+import { Settings, Bell, Target } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 export default function Home() {
